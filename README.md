@@ -1,16 +1,49 @@
-## Hi there 👋
+## Oiie, eu me chamo Esther Rifisch!🦋
+• Tenho 15 anos, estou no 1º ano do EM. 
 
-<!--
-**EstherRifisch/EstherRifisch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+• Trabalho na *[UEMG](https://uemg.br/)* no projeto *[O'pcevê](https://www.opceve.art.br/)* que junta educação, tecnologia e artes.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Sou aluna do projeto *[Favela ware](https://favelaware.animahub.com.br/home)* de programação.
+
+
+👩🏻‍💻***No projeto estou aprendendo sobre:***
+
+         
+  <img
+    align="left"
+    alt="git"
+    title="git"
+    width="30px"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
+    />
+    
+   <img 
+     align="left"
+    alt="git"
+    title="git"
+    width="30px"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+     />
+          
+        
+  <img 
+      align="left"
+    alt="git"
+    title="git"
+    width="30px"
+   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+    />
+
+   <img 
+      align="left"
+    alt="git"
+    title="git"
+    width="30px"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+     />
+          
+
+
+
+          
