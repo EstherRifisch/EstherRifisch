@@ -1,9 +1,5 @@
 ## Oiie, eu me chamo Esther Rifisch!🦋
-• Tenho 15 anos, estou no 1º ano do EM. 
-
-• Trabalho na *[UEMG](https://uemg.br/)* no projeto *[O'pcevê](https://www.opceve.art.br/)* que junta educação, tecnologia e artes.
-
-
+• Tenho 16 anos, estou no 2 ano do EM. 
 • Sou aluna do projeto *[Favela ware](https://favelaware.animahub.com.br/home)* de programação.
 
 
